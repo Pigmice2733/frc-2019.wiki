@@ -1,6 +1,6 @@
 The elevator on the robot is controlled using motion-profiled PID controllers. The code is described below to aid in creating similar components (position-controlled arm, etc.).
 
-```
+```java
 // Sets the package the code is in, this should generally match the folder path - "/src/main/java/com/pigmice/frc/robot/subsystems"
 package com.pigmice.frc.robot.subsystems;
 
